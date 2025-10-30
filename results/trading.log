@@ -1,0 +1,784 @@
+2025-10-29 18:43:28,945 - main - INFO - Plan: DEMO
+2025-10-29 18:43:39,221 - main - INFO - Running single trading cycle...
+2025-10-29 18:43:39,221 - orchestrator - INFO - Starting trading cycle...
+2025-10-29 18:43:39,221 - orchestrator - INFO - Monitoring 40 tickers
+2025-10-29 18:43:43,429 - orchestrator - ERROR - Trading cycle failed: 'int' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\agents\orchestrator.py", line 48, in run_trading_cycle
+    snapshot = fetch_realtime_data(tickers)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\data_fetcher.py", line 69, in fetch_realtime_data
+    "price": data.get("lastPrice"),
+             ^^^^^^^^
+AttributeError: 'int' object has no attribute 'get'
+2025-10-29 18:44:02,296 - main - INFO - Plan: DEMO
+2025-10-29 18:44:04,774 - main - INFO - Starting scheduled trading...
+2025-10-29 18:44:20,262 - main - INFO - Scheduled trading stopped by user
+2025-10-29 18:44:27,037 - main - INFO - Plan: DEMO
+2025-10-29 18:45:09,211 - main - INFO - Plan: DEMO
+2025-10-29 18:45:11,073 - main - INFO - Running single trading cycle...
+2025-10-29 18:45:11,073 - orchestrator - INFO - Starting trading cycle...
+2025-10-29 18:45:11,081 - orchestrator - INFO - Monitoring 40 tickers
+2025-10-29 18:45:14,534 - orchestrator - ERROR - Trading cycle failed: 'int' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\agents\orchestrator.py", line 48, in run_trading_cycle
+    snapshot = fetch_realtime_data(tickers)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\data_fetcher.py", line 69, in fetch_realtime_data
+    "price": data.get("lastPrice"),
+             ^^^^^^^^
+AttributeError: 'int' object has no attribute 'get'
+2025-10-29 18:48:39,449 - main - INFO - Agentic Trading System Starting...
+2025-10-29 18:48:39,449 - main - INFO - Plan: DEMO
+2025-10-29 18:48:39,449 - main - INFO - Capital: Rs.100000
+2025-10-29 18:48:41,301 - main - INFO - Running single trading cycle...
+2025-10-29 18:48:41,303 - orchestrator - INFO - Starting trading cycle...
+2025-10-29 18:48:41,303 - orchestrator - INFO - Monitoring 40 tickers
+2025-10-29 18:49:23,578 - main - INFO - Agentic Trading System Starting...
+2025-10-29 18:49:23,578 - main - INFO - Plan: DEMO
+2025-10-29 18:49:23,578 - main - INFO - Capital: Rs.100000
+2025-10-29 18:57:27,746 - main - INFO - Agentic Trading System Starting...
+2025-10-29 18:57:27,746 - main - INFO - Plan: DEMO
+2025-10-29 18:57:27,746 - main - INFO - Capital: Rs.100000
+2025-10-29 18:57:42,222 - orchestrator - INFO - Starting trading cycle...
+2025-10-29 18:57:42,222 - orchestrator - INFO - Monitoring 40 tickers
+2025-10-29 18:59:11,383 - yfinance - ERROR - $TATAMOTORS.NS: possibly delisted; no price data found  (period=1d)
+2025-10-29 19:00:07,851 - orchestrator - INFO - Fetched data for 39 tickers
+2025-10-29 19:01:29,475 - main - INFO - Agentic Trading System Starting...
+2025-10-29 19:01:29,475 - main - INFO - Plan: DEMO
+2025-10-29 19:01:29,475 - main - INFO - Capital: Rs.100000
+2025-10-29 19:01:58,282 - orchestrator - INFO - Starting trading cycle...
+2025-10-29 19:01:58,290 - orchestrator - INFO - Monitoring 40 tickers
+2025-10-29 19:02:08,738 - orchestrator - INFO - Starting trading cycle...
+2025-10-29 19:02:08,738 - orchestrator - INFO - Monitoring 40 tickers
+2025-10-29 19:03:21,307 - yfinance - ERROR - $TATAMOTORS.NS: possibly delisted; no price data found  (period=1d)
+2025-10-29 19:03:31,770 - yfinance - ERROR - $TATAMOTORS.NS: possibly delisted; no price data found  (period=1d)
+2025-10-29 19:04:22,677 - orchestrator - INFO - Fetched data for 39 tickers
+2025-10-29 19:04:34,609 - orchestrator - INFO - Fetched data for 39 tickers
+2025-10-29 19:05:37,033 - yfinance - ERROR - $TATAMOTORS.NS: possibly delisted; no price data found  (period=1d)
+2025-10-29 19:05:48,614 - yfinance - ERROR - $TATAMOTORS.NS: possibly delisted; no price data found  (period=1d)
+2025-10-29 19:21:59,145 - yfinance - ERROR - Failed to get ticker 'BPCL.NS' reason: Failed to perform, curl: (28) Operation timed out after 909805 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2025-10-29 19:21:59,224 - yfinance - ERROR - $ITC.NS: possibly delisted; no price data found  (period=1mo)
+2025-10-29 19:22:07,442 - orchestrator - ERROR - Trading cycle failed: Object of type int64 is not JSON serializable
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\agents\orchestrator.py", line 62, in run_trading_cycle
+    picks = run_selector(top_n=8)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sande\stock_trader_AI_upstox\agents\selector_agent.py", line 118, in run_selector
+    {json.dumps(scored_tickers, indent=2)}
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 430, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable
+2025-10-29 22:41:12,771 - main - INFO - Agentic Trading System Starting...
+2025-10-29 22:41:12,779 - main - INFO - Plan: DEMO
+2025-10-29 22:41:12,779 - main - INFO - Capital: Rs.100000
+2025-10-29 22:52:03,191 - main - INFO - Agentic Trading System Starting...
+2025-10-29 22:52:03,191 - main - INFO - Plan: DEMO
+2025-10-29 22:52:03,191 - main - INFO - Capital: Rs.100000
+2025-10-30 10:20:01,673 - main - INFO - Agentic Trading System Starting...
+2025-10-30 10:20:01,673 - main - INFO - Plan: DEMO
+2025-10-30 10:20:01,673 - main - INFO - Capital: Rs.100000
+2025-10-30 10:20:10,109 - main - INFO - Running single trading cycle...
+2025-10-30 10:20:10,109 - orchestrator - INFO - Starting trading cycle...
+2025-10-30 10:20:10,109 - orchestrator - INFO - Monitoring 40 tickers
+2025-10-30 10:21:28,248 - yfinance - ERROR - $TATAMOTORS.NS: possibly delisted; no price data found  (period=1d)
+2025-10-30 10:24:21,454 - orchestrator - INFO - Starting trading cycle...
+2025-10-30 10:24:21,463 - orchestrator - INFO - Monitoring 40 tickers
+2025-10-30 10:25:38,778 - yfinance - ERROR - $TATAMOTORS.NS: possibly delisted; no price data found  (period=1d)
+2025-10-30 10:26:33,406 - orchestrator - INFO - Fetched data for 39 tickers
+2025-10-30 10:27:47,064 - yfinance - ERROR - $TATAMOTORS.NS: possibly delisted; no price data found  (period=1d)
+2025-10-30 10:28:42,013 - data_fetcher - INFO - Fetching RELIANCE data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:42,013 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:42,016 - data_fetcher - WARNING - ⚠️ Upstox returned no data for RELIANCE
+2025-10-30 10:28:42,075 - data_fetcher - INFO - Trying Yahoo Finance for RELIANCE...
+2025-10-30 10:28:42,313 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for RELIANCE
+2025-10-30 10:28:42,322 - data_fetcher - INFO - Fetching TCS data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:42,322 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:42,322 - data_fetcher - WARNING - ⚠️ Upstox returned no data for TCS
+2025-10-30 10:28:42,329 - data_fetcher - INFO - Trying Yahoo Finance for TCS...
+2025-10-30 10:28:42,502 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for TCS
+2025-10-30 10:28:42,502 - data_fetcher - INFO - Fetching HDFCBANK data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:42,502 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:42,502 - data_fetcher - WARNING - ⚠️ Upstox returned no data for HDFCBANK
+2025-10-30 10:28:42,502 - data_fetcher - INFO - Trying Yahoo Finance for HDFCBANK...
+2025-10-30 10:28:42,680 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for HDFCBANK
+2025-10-30 10:28:42,680 - data_fetcher - INFO - Fetching INFY data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:42,680 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:42,680 - data_fetcher - WARNING - ⚠️ Upstox returned no data for INFY
+2025-10-30 10:28:42,680 - data_fetcher - INFO - Trying Yahoo Finance for INFY...
+2025-10-30 10:28:42,841 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for INFY
+2025-10-30 10:28:42,848 - data_fetcher - INFO - Fetching HINDUNILVR data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:42,848 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:42,848 - data_fetcher - WARNING - ⚠️ Upstox returned no data for HINDUNILVR
+2025-10-30 10:28:42,848 - data_fetcher - INFO - Trying Yahoo Finance for HINDUNILVR...
+2025-10-30 10:28:42,995 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for HINDUNILVR
+2025-10-30 10:28:43,003 - data_fetcher - INFO - Fetching ICICIBANK data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:43,003 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:43,003 - data_fetcher - WARNING - ⚠️ Upstox returned no data for ICICIBANK
+2025-10-30 10:28:43,003 - data_fetcher - INFO - Trying Yahoo Finance for ICICIBANK...
+2025-10-30 10:28:43,150 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for ICICIBANK
+2025-10-30 10:28:43,150 - data_fetcher - INFO - Fetching KOTAKBANK data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:43,150 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:43,150 - data_fetcher - WARNING - ⚠️ Upstox returned no data for KOTAKBANK
+2025-10-30 10:28:43,150 - data_fetcher - INFO - Trying Yahoo Finance for KOTAKBANK...
+2025-10-30 10:28:43,307 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for KOTAKBANK
+2025-10-30 10:28:43,310 - data_fetcher - INFO - Fetching BHARTIARTL data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:43,310 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:43,310 - data_fetcher - WARNING - ⚠️ Upstox returned no data for BHARTIARTL
+2025-10-30 10:28:43,311 - data_fetcher - INFO - Trying Yahoo Finance for BHARTIARTL...
+2025-10-30 10:28:43,446 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for BHARTIARTL
+2025-10-30 10:28:43,446 - data_fetcher - INFO - Fetching ITC data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:43,446 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:43,446 - data_fetcher - WARNING - ⚠️ Upstox returned no data for ITC
+2025-10-30 10:28:43,446 - data_fetcher - INFO - Trying Yahoo Finance for ITC...
+2025-10-30 10:28:43,596 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for ITC
+2025-10-30 10:28:43,601 - data_fetcher - INFO - Fetching SBIN data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:43,601 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:43,601 - data_fetcher - WARNING - ⚠️ Upstox returned no data for SBIN
+2025-10-30 10:28:43,604 - data_fetcher - INFO - Trying Yahoo Finance for SBIN...
+2025-10-30 10:28:43,858 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for SBIN
+2025-10-30 10:28:43,862 - data_fetcher - INFO - Fetching ASIANPAINT data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:43,863 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:43,863 - data_fetcher - WARNING - ⚠️ Upstox returned no data for ASIANPAINT
+2025-10-30 10:28:43,866 - data_fetcher - INFO - Trying Yahoo Finance for ASIANPAINT...
+2025-10-30 10:28:44,069 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for ASIANPAINT
+2025-10-30 10:28:44,070 - data_fetcher - INFO - Fetching MARUTI data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:44,071 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:44,071 - data_fetcher - WARNING - ⚠️ Upstox returned no data for MARUTI
+2025-10-30 10:28:44,071 - data_fetcher - INFO - Trying Yahoo Finance for MARUTI...
+2025-10-30 10:28:44,284 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for MARUTI
+2025-10-30 10:28:44,286 - data_fetcher - INFO - Fetching BAJFINANCE data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:44,286 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:44,288 - data_fetcher - WARNING - ⚠️ Upstox returned no data for BAJFINANCE
+2025-10-30 10:28:44,288 - data_fetcher - INFO - Trying Yahoo Finance for BAJFINANCE...
+2025-10-30 10:28:44,564 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for BAJFINANCE
+2025-10-30 10:28:44,564 - data_fetcher - INFO - Fetching HCLTECH data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:44,564 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:44,564 - data_fetcher - WARNING - ⚠️ Upstox returned no data for HCLTECH
+2025-10-30 10:28:44,564 - data_fetcher - INFO - Trying Yahoo Finance for HCLTECH...
+2025-10-30 10:28:44,727 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for HCLTECH
+2025-10-30 10:28:44,727 - data_fetcher - INFO - Fetching AXISBANK data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:44,727 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:44,734 - data_fetcher - WARNING - ⚠️ Upstox returned no data for AXISBANK
+2025-10-30 10:28:44,734 - data_fetcher - INFO - Trying Yahoo Finance for AXISBANK...
+2025-10-30 10:28:44,977 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for AXISBANK
+2025-10-30 10:28:44,977 - data_fetcher - INFO - Fetching LT data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:44,977 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:44,977 - data_fetcher - WARNING - ⚠️ Upstox returned no data for LT
+2025-10-30 10:28:44,977 - data_fetcher - INFO - Trying Yahoo Finance for LT...
+2025-10-30 10:28:45,112 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for LT
+2025-10-30 10:28:45,120 - data_fetcher - INFO - Fetching WIPRO data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:45,120 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:45,120 - data_fetcher - WARNING - ⚠️ Upstox returned no data for WIPRO
+2025-10-30 10:28:45,120 - data_fetcher - INFO - Trying Yahoo Finance for WIPRO...
+2025-10-30 10:28:45,278 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for WIPRO
+2025-10-30 10:28:45,278 - data_fetcher - INFO - Fetching ULTRACEMCO data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:45,278 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:45,278 - data_fetcher - WARNING - ⚠️ Upstox returned no data for ULTRACEMCO
+2025-10-30 10:28:45,278 - data_fetcher - INFO - Trying Yahoo Finance for ULTRACEMCO...
+2025-10-30 10:28:45,436 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for ULTRACEMCO
+2025-10-30 10:28:45,436 - data_fetcher - INFO - Fetching NESTLEIND data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:45,436 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:45,436 - data_fetcher - WARNING - ⚠️ Upstox returned no data for NESTLEIND
+2025-10-30 10:28:45,436 - data_fetcher - INFO - Trying Yahoo Finance for NESTLEIND...
+2025-10-30 10:28:45,588 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for NESTLEIND
+2025-10-30 10:28:45,588 - data_fetcher - INFO - Fetching POWERGRID data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:45,588 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:45,588 - data_fetcher - WARNING - ⚠️ Upstox returned no data for POWERGRID
+2025-10-30 10:28:45,596 - data_fetcher - INFO - Trying Yahoo Finance for POWERGRID...
+2025-10-30 10:28:45,898 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for POWERGRID
+2025-10-30 10:28:45,898 - data_fetcher - INFO - Fetching NTPC data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:45,898 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:45,905 - data_fetcher - WARNING - ⚠️ Upstox returned no data for NTPC
+2025-10-30 10:28:45,906 - data_fetcher - INFO - Trying Yahoo Finance for NTPC...
+2025-10-30 10:28:46,103 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for NTPC
+2025-10-30 10:28:46,111 - data_fetcher - INFO - Fetching ONGC data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:46,111 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:46,111 - data_fetcher - WARNING - ⚠️ Upstox returned no data for ONGC
+2025-10-30 10:28:46,111 - data_fetcher - INFO - Trying Yahoo Finance for ONGC...
+2025-10-30 10:28:46,290 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for ONGC
+2025-10-30 10:28:46,300 - data_fetcher - INFO - Fetching M&M data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:46,300 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:46,300 - data_fetcher - WARNING - ⚠️ Upstox returned no data for M&M
+2025-10-30 10:28:46,300 - data_fetcher - INFO - Trying Yahoo Finance for M&M...
+2025-10-30 10:28:46,620 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for M&M
+2025-10-30 10:28:46,620 - data_fetcher - INFO - Fetching TECHM data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:46,620 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:46,620 - data_fetcher - WARNING - ⚠️ Upstox returned no data for TECHM
+2025-10-30 10:28:46,620 - data_fetcher - INFO - Trying Yahoo Finance for TECHM...
+2025-10-30 10:28:46,917 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for TECHM
+2025-10-30 10:28:46,925 - data_fetcher - INFO - Fetching SUNPHARMA data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:46,925 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:46,925 - data_fetcher - WARNING - ⚠️ Upstox returned no data for SUNPHARMA
+2025-10-30 10:28:46,925 - data_fetcher - INFO - Trying Yahoo Finance for SUNPHARMA...
+2025-10-30 10:28:47,226 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for SUNPHARMA
+2025-10-30 10:28:47,226 - data_fetcher - INFO - Fetching DRREDDY data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:47,226 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:47,226 - data_fetcher - WARNING - ⚠️ Upstox returned no data for DRREDDY
+2025-10-30 10:28:47,226 - data_fetcher - INFO - Trying Yahoo Finance for DRREDDY...
+2025-10-30 10:28:47,388 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for DRREDDY
+2025-10-30 10:28:47,388 - data_fetcher - INFO - Fetching CIPLA data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:47,388 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:47,388 - data_fetcher - WARNING - ⚠️ Upstox returned no data for CIPLA
+2025-10-30 10:28:47,388 - data_fetcher - INFO - Trying Yahoo Finance for CIPLA...
+2025-10-30 10:28:47,527 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for CIPLA
+2025-10-30 10:28:47,527 - data_fetcher - INFO - Fetching JSWSTEEL data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:47,527 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:47,527 - data_fetcher - WARNING - ⚠️ Upstox returned no data for JSWSTEEL
+2025-10-30 10:28:47,535 - data_fetcher - INFO - Trying Yahoo Finance for JSWSTEEL...
+2025-10-30 10:28:47,656 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for JSWSTEEL
+2025-10-30 10:28:47,664 - data_fetcher - INFO - Fetching TATASTEEL data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:47,664 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:47,664 - data_fetcher - WARNING - ⚠️ Upstox returned no data for TATASTEEL
+2025-10-30 10:28:47,664 - data_fetcher - INFO - Trying Yahoo Finance for TATASTEEL...
+2025-10-30 10:28:47,835 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for TATASTEEL
+2025-10-30 10:28:47,835 - data_fetcher - INFO - Fetching HINDALCO data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:47,835 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:47,835 - data_fetcher - WARNING - ⚠️ Upstox returned no data for HINDALCO
+2025-10-30 10:28:47,835 - data_fetcher - INFO - Trying Yahoo Finance for HINDALCO...
+2025-10-30 10:28:48,004 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for HINDALCO
+2025-10-30 10:28:48,005 - data_fetcher - INFO - Fetching ADANIPORTS data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:48,005 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:48,005 - data_fetcher - WARNING - ⚠️ Upstox returned no data for ADANIPORTS
+2025-10-30 10:28:48,005 - data_fetcher - INFO - Trying Yahoo Finance for ADANIPORTS...
+2025-10-30 10:28:48,155 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for ADANIPORTS
+2025-10-30 10:28:48,163 - data_fetcher - INFO - Fetching COALINDIA data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:48,163 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:48,163 - data_fetcher - WARNING - ⚠️ Upstox returned no data for COALINDIA
+2025-10-30 10:28:48,163 - data_fetcher - INFO - Trying Yahoo Finance for COALINDIA...
+2025-10-30 10:28:48,314 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for COALINDIA
+2025-10-30 10:28:48,314 - data_fetcher - INFO - Fetching IOC data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:48,314 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:48,314 - data_fetcher - WARNING - ⚠️ Upstox returned no data for IOC
+2025-10-30 10:28:48,323 - data_fetcher - INFO - Trying Yahoo Finance for IOC...
+2025-10-30 10:28:48,551 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for IOC
+2025-10-30 10:28:48,559 - data_fetcher - INFO - Fetching BPCL data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:48,559 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:48,559 - data_fetcher - WARNING - ⚠️ Upstox returned no data for BPCL
+2025-10-30 10:28:48,559 - data_fetcher - INFO - Trying Yahoo Finance for BPCL...
+2025-10-30 10:28:48,706 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for BPCL
+2025-10-30 10:28:48,714 - data_fetcher - INFO - Fetching GRASIM data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:48,714 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:48,714 - data_fetcher - WARNING - ⚠️ Upstox returned no data for GRASIM
+2025-10-30 10:28:48,714 - data_fetcher - INFO - Trying Yahoo Finance for GRASIM...
+2025-10-30 10:28:48,973 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for GRASIM
+2025-10-30 10:28:48,973 - data_fetcher - INFO - Fetching SHREECEM data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:48,973 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:48,973 - data_fetcher - WARNING - ⚠️ Upstox returned no data for SHREECEM
+2025-10-30 10:28:48,973 - data_fetcher - INFO - Trying Yahoo Finance for SHREECEM...
+2025-10-30 10:28:49,170 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for SHREECEM
+2025-10-30 10:28:49,170 - data_fetcher - INFO - Fetching BRITANNIA data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:49,170 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:49,170 - data_fetcher - WARNING - ⚠️ Upstox returned no data for BRITANNIA
+2025-10-30 10:28:49,170 - data_fetcher - INFO - Trying Yahoo Finance for BRITANNIA...
+2025-10-30 10:28:49,402 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for BRITANNIA
+2025-10-30 10:28:49,411 - data_fetcher - INFO - Fetching DIVISLAB data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:49,411 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:49,411 - data_fetcher - WARNING - ⚠️ Upstox returned no data for DIVISLAB
+2025-10-30 10:28:49,411 - data_fetcher - INFO - Trying Yahoo Finance for DIVISLAB...
+2025-10-30 10:28:49,572 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for DIVISLAB
+2025-10-30 10:28:49,572 - data_fetcher - INFO - Fetching HEROMOTOCO data from 2025-09-30 to 2025-10-30
+2025-10-30 10:28:49,572 - upstox_client - WARNING - No access token. Using mock/fallback data.
+2025-10-30 10:28:49,572 - data_fetcher - WARNING - ⚠️ Upstox returned no data for HEROMOTOCO
+2025-10-30 10:28:49,572 - data_fetcher - INFO - Trying Yahoo Finance for HEROMOTOCO...
+2025-10-30 10:28:49,737 - data_fetcher - INFO - ✅ Yahoo Finance: Retrieved 21 rows for HEROMOTOCO
+2025-10-30 10:28:49,737 - orchestrator - ERROR - Trading cycle failed: Object of type int64 is not JSON serializable
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\agents\orchestrator.py", line 62, in run_trading_cycle
+    picks = run_selector(top_n=8)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sande\stock_trader_AI_upstox\agents\selector_agent.py", line 118, in run_selector
+    {json.dumps(scored_tickers, indent=2)}
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 430, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable
+2025-10-30 10:59:38,113 - orchestrator - INFO - ==================================================
+2025-10-30 10:59:38,114 - orchestrator - INFO - Starting trading cycle...
+2025-10-30 10:59:38,114 - orchestrator - INFO - ==================================================
+2025-10-30 10:59:38,115 - orchestrator - INFO - Step 1/5: Loading tickers...
+2025-10-30 10:59:38,115 - orchestrator - INFO - [OK] Monitoring 40 tickers
+2025-10-30 10:59:38,115 - orchestrator - INFO - Step 2/5: Fetching market data...
+2025-10-30 10:59:52,691 - orchestrator - INFO - [OK] Fetched data for 5/5 tickers
+2025-10-30 10:59:52,691 - orchestrator - INFO - Step 3/5: Running stock selector...
+2025-10-30 11:00:56,305 - yfinance - ERROR - $TATAMOTORS.NS: possibly delisted; no price data found  (period=1d)
+2025-10-30 11:01:42,185 - data_fetcher - INFO - Fetching RELIANCE data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:42,187 - upstox_client - ERROR - Error fetching historical data for RELIANCE: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:42,189 - data_fetcher - WARNING - [WARN] Upstox returned no data for RELIANCE
+2025-10-30 11:01:42,189 - data_fetcher - INFO - Trying Yahoo Finance for RELIANCE...
+2025-10-30 11:01:42,399 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for RELIANCE
+2025-10-30 11:01:42,402 - data_fetcher - INFO - Fetching TCS data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:42,402 - upstox_client - ERROR - Error fetching historical data for TCS: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:42,403 - data_fetcher - WARNING - [WARN] Upstox returned no data for TCS
+2025-10-30 11:01:42,404 - data_fetcher - INFO - Trying Yahoo Finance for TCS...
+2025-10-30 11:01:42,631 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for TCS
+2025-10-30 11:01:42,632 - data_fetcher - INFO - Fetching HDFCBANK data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:42,633 - upstox_client - ERROR - Error fetching historical data for HDFCBANK: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:42,634 - data_fetcher - WARNING - [WARN] Upstox returned no data for HDFCBANK
+2025-10-30 11:01:42,634 - data_fetcher - INFO - Trying Yahoo Finance for HDFCBANK...
+2025-10-30 11:01:42,771 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for HDFCBANK
+2025-10-30 11:01:42,772 - data_fetcher - INFO - Fetching INFY data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:42,774 - upstox_client - ERROR - Error fetching historical data for INFY: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:42,774 - data_fetcher - WARNING - [WARN] Upstox returned no data for INFY
+2025-10-30 11:01:42,774 - data_fetcher - INFO - Trying Yahoo Finance for INFY...
+2025-10-30 11:01:42,950 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for INFY
+2025-10-30 11:01:42,951 - data_fetcher - INFO - Fetching HINDUNILVR data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:42,952 - upstox_client - ERROR - Error fetching historical data for HINDUNILVR: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:42,952 - data_fetcher - WARNING - [WARN] Upstox returned no data for HINDUNILVR
+2025-10-30 11:01:42,953 - data_fetcher - INFO - Trying Yahoo Finance for HINDUNILVR...
+2025-10-30 11:01:43,090 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for HINDUNILVR
+2025-10-30 11:01:43,091 - data_fetcher - INFO - Fetching ICICIBANK data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:43,091 - upstox_client - ERROR - Error fetching historical data for ICICIBANK: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:43,092 - data_fetcher - WARNING - [WARN] Upstox returned no data for ICICIBANK
+2025-10-30 11:01:43,092 - data_fetcher - INFO - Trying Yahoo Finance for ICICIBANK...
+2025-10-30 11:01:43,250 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for ICICIBANK
+2025-10-30 11:01:43,251 - data_fetcher - INFO - Fetching KOTAKBANK data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:43,252 - upstox_client - ERROR - Error fetching historical data for KOTAKBANK: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:43,253 - data_fetcher - WARNING - [WARN] Upstox returned no data for KOTAKBANK
+2025-10-30 11:01:43,253 - data_fetcher - INFO - Trying Yahoo Finance for KOTAKBANK...
+2025-10-30 11:01:43,421 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for KOTAKBANK
+2025-10-30 11:01:43,422 - data_fetcher - INFO - Fetching BHARTIARTL data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:43,423 - upstox_client - ERROR - Error fetching historical data for BHARTIARTL: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:43,423 - data_fetcher - WARNING - [WARN] Upstox returned no data for BHARTIARTL
+2025-10-30 11:01:43,423 - data_fetcher - INFO - Trying Yahoo Finance for BHARTIARTL...
+2025-10-30 11:01:43,549 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for BHARTIARTL
+2025-10-30 11:01:43,550 - data_fetcher - INFO - Fetching ITC data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:43,551 - upstox_client - ERROR - Error fetching historical data for ITC: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:43,553 - data_fetcher - WARNING - [WARN] Upstox returned no data for ITC
+2025-10-30 11:01:43,553 - data_fetcher - INFO - Trying Yahoo Finance for ITC...
+2025-10-30 11:01:43,718 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for ITC
+2025-10-30 11:01:43,719 - data_fetcher - INFO - Fetching SBIN data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:43,720 - upstox_client - ERROR - Error fetching historical data for SBIN: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:43,721 - data_fetcher - WARNING - [WARN] Upstox returned no data for SBIN
+2025-10-30 11:01:43,721 - data_fetcher - INFO - Trying Yahoo Finance for SBIN...
+2025-10-30 11:01:43,858 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for SBIN
+2025-10-30 11:01:43,859 - data_fetcher - INFO - Fetching ASIANPAINT data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:43,860 - upstox_client - ERROR - Error fetching historical data for ASIANPAINT: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:43,861 - data_fetcher - WARNING - [WARN] Upstox returned no data for ASIANPAINT
+2025-10-30 11:01:43,861 - data_fetcher - INFO - Trying Yahoo Finance for ASIANPAINT...
+2025-10-30 11:01:44,012 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for ASIANPAINT
+2025-10-30 11:01:44,014 - data_fetcher - INFO - Fetching MARUTI data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:44,014 - upstox_client - ERROR - Error fetching historical data for MARUTI: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:44,015 - data_fetcher - WARNING - [WARN] Upstox returned no data for MARUTI
+2025-10-30 11:01:44,015 - data_fetcher - INFO - Trying Yahoo Finance for MARUTI...
+2025-10-30 11:01:44,176 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for MARUTI
+2025-10-30 11:01:44,178 - data_fetcher - INFO - Fetching BAJFINANCE data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:44,179 - upstox_client - ERROR - Error fetching historical data for BAJFINANCE: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:44,179 - data_fetcher - WARNING - [WARN] Upstox returned no data for BAJFINANCE
+2025-10-30 11:01:44,179 - data_fetcher - INFO - Trying Yahoo Finance for BAJFINANCE...
+2025-10-30 11:01:44,349 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for BAJFINANCE
+2025-10-30 11:01:44,351 - data_fetcher - INFO - Fetching HCLTECH data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:44,351 - upstox_client - ERROR - Error fetching historical data for HCLTECH: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:44,352 - data_fetcher - WARNING - [WARN] Upstox returned no data for HCLTECH
+2025-10-30 11:01:44,352 - data_fetcher - INFO - Trying Yahoo Finance for HCLTECH...
+2025-10-30 11:01:44,505 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for HCLTECH
+2025-10-30 11:01:44,506 - data_fetcher - INFO - Fetching AXISBANK data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:44,507 - upstox_client - ERROR - Error fetching historical data for AXISBANK: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:44,508 - data_fetcher - WARNING - [WARN] Upstox returned no data for AXISBANK
+2025-10-30 11:01:44,508 - data_fetcher - INFO - Trying Yahoo Finance for AXISBANK...
+2025-10-30 11:01:44,662 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for AXISBANK
+2025-10-30 11:01:44,663 - data_fetcher - INFO - Fetching LT data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:44,664 - upstox_client - ERROR - Error fetching historical data for LT: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:44,664 - data_fetcher - WARNING - [WARN] Upstox returned no data for LT
+2025-10-30 11:01:44,665 - data_fetcher - INFO - Trying Yahoo Finance for LT...
+2025-10-30 11:01:44,792 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for LT
+2025-10-30 11:01:44,794 - data_fetcher - INFO - Fetching WIPRO data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:44,794 - upstox_client - ERROR - Error fetching historical data for WIPRO: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:44,795 - data_fetcher - WARNING - [WARN] Upstox returned no data for WIPRO
+2025-10-30 11:01:44,795 - data_fetcher - INFO - Trying Yahoo Finance for WIPRO...
+2025-10-30 11:01:44,947 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for WIPRO
+2025-10-30 11:01:44,949 - data_fetcher - INFO - Fetching ULTRACEMCO data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:44,949 - upstox_client - ERROR - Error fetching historical data for ULTRACEMCO: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:44,950 - data_fetcher - WARNING - [WARN] Upstox returned no data for ULTRACEMCO
+2025-10-30 11:01:44,950 - data_fetcher - INFO - Trying Yahoo Finance for ULTRACEMCO...
+2025-10-30 11:01:45,118 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for ULTRACEMCO
+2025-10-30 11:01:45,118 - data_fetcher - INFO - Fetching NESTLEIND data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:45,119 - upstox_client - ERROR - Error fetching historical data for NESTLEIND: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:45,119 - data_fetcher - WARNING - [WARN] Upstox returned no data for NESTLEIND
+2025-10-30 11:01:45,120 - data_fetcher - INFO - Trying Yahoo Finance for NESTLEIND...
+2025-10-30 11:01:45,262 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for NESTLEIND
+2025-10-30 11:01:45,264 - data_fetcher - INFO - Fetching POWERGRID data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:45,264 - upstox_client - ERROR - Error fetching historical data for POWERGRID: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:45,264 - data_fetcher - WARNING - [WARN] Upstox returned no data for POWERGRID
+2025-10-30 11:01:45,265 - data_fetcher - INFO - Trying Yahoo Finance for POWERGRID...
+2025-10-30 11:01:45,450 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for POWERGRID
+2025-10-30 11:01:45,451 - data_fetcher - INFO - Fetching NTPC data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:45,452 - upstox_client - ERROR - Error fetching historical data for NTPC: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:45,452 - data_fetcher - WARNING - [WARN] Upstox returned no data for NTPC
+2025-10-30 11:01:45,453 - data_fetcher - INFO - Trying Yahoo Finance for NTPC...
+2025-10-30 11:01:45,575 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for NTPC
+2025-10-30 11:01:45,577 - data_fetcher - INFO - Fetching ONGC data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:45,577 - upstox_client - ERROR - Error fetching historical data for ONGC: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:45,578 - data_fetcher - WARNING - [WARN] Upstox returned no data for ONGC
+2025-10-30 11:01:45,578 - data_fetcher - INFO - Trying Yahoo Finance for ONGC...
+2025-10-30 11:01:45,724 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for ONGC
+2025-10-30 11:01:45,726 - data_fetcher - INFO - Fetching M&M data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:45,726 - upstox_client - ERROR - Error fetching historical data for M&M: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:45,727 - data_fetcher - WARNING - [WARN] Upstox returned no data for M&M
+2025-10-30 11:01:45,728 - data_fetcher - INFO - Trying Yahoo Finance for M&M...
+2025-10-30 11:01:45,887 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for M&M
+2025-10-30 11:01:45,890 - data_fetcher - INFO - Fetching TECHM data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:45,890 - upstox_client - ERROR - Error fetching historical data for TECHM: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:45,890 - data_fetcher - WARNING - [WARN] Upstox returned no data for TECHM
+2025-10-30 11:01:45,890 - data_fetcher - INFO - Trying Yahoo Finance for TECHM...
+2025-10-30 11:01:46,012 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for TECHM
+2025-10-30 11:01:46,013 - data_fetcher - INFO - Fetching SUNPHARMA data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:46,014 - upstox_client - ERROR - Error fetching historical data for SUNPHARMA: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:46,014 - data_fetcher - WARNING - [WARN] Upstox returned no data for SUNPHARMA
+2025-10-30 11:01:46,015 - data_fetcher - INFO - Trying Yahoo Finance for SUNPHARMA...
+2025-10-30 11:01:46,167 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for SUNPHARMA
+2025-10-30 11:01:46,169 - data_fetcher - INFO - Fetching DRREDDY data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:46,169 - upstox_client - ERROR - Error fetching historical data for DRREDDY: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:46,170 - data_fetcher - WARNING - [WARN] Upstox returned no data for DRREDDY
+2025-10-30 11:01:46,171 - data_fetcher - INFO - Trying Yahoo Finance for DRREDDY...
+2025-10-30 11:01:46,343 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for DRREDDY
+2025-10-30 11:01:46,344 - data_fetcher - INFO - Fetching CIPLA data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:46,344 - upstox_client - ERROR - Error fetching historical data for CIPLA: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:46,345 - data_fetcher - WARNING - [WARN] Upstox returned no data for CIPLA
+2025-10-30 11:01:46,345 - data_fetcher - INFO - Trying Yahoo Finance for CIPLA...
+2025-10-30 11:01:46,550 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for CIPLA
+2025-10-30 11:01:46,551 - data_fetcher - INFO - Fetching JSWSTEEL data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:46,552 - upstox_client - ERROR - Error fetching historical data for JSWSTEEL: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:46,552 - data_fetcher - WARNING - [WARN] Upstox returned no data for JSWSTEEL
+2025-10-30 11:01:46,553 - data_fetcher - INFO - Trying Yahoo Finance for JSWSTEEL...
+2025-10-30 11:01:46,699 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for JSWSTEEL
+2025-10-30 11:01:46,701 - data_fetcher - INFO - Fetching TATASTEEL data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:46,702 - upstox_client - ERROR - Error fetching historical data for TATASTEEL: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:46,702 - data_fetcher - WARNING - [WARN] Upstox returned no data for TATASTEEL
+2025-10-30 11:01:46,704 - data_fetcher - INFO - Trying Yahoo Finance for TATASTEEL...
+2025-10-30 11:01:46,835 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for TATASTEEL
+2025-10-30 11:01:46,837 - data_fetcher - INFO - Fetching HINDALCO data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:46,837 - upstox_client - ERROR - Error fetching historical data for HINDALCO: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:46,838 - data_fetcher - WARNING - [WARN] Upstox returned no data for HINDALCO
+2025-10-30 11:01:46,838 - data_fetcher - INFO - Trying Yahoo Finance for HINDALCO...
+2025-10-30 11:01:46,967 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for HINDALCO
+2025-10-30 11:01:46,968 - data_fetcher - INFO - Fetching ADANIPORTS data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:46,969 - upstox_client - ERROR - Error fetching historical data for ADANIPORTS: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:46,970 - data_fetcher - WARNING - [WARN] Upstox returned no data for ADANIPORTS
+2025-10-30 11:01:46,970 - data_fetcher - INFO - Trying Yahoo Finance for ADANIPORTS...
+2025-10-30 11:01:47,109 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for ADANIPORTS
+2025-10-30 11:01:47,110 - data_fetcher - INFO - Fetching COALINDIA data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:47,112 - upstox_client - ERROR - Error fetching historical data for COALINDIA: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:47,112 - data_fetcher - WARNING - [WARN] Upstox returned no data for COALINDIA
+2025-10-30 11:01:47,112 - data_fetcher - INFO - Trying Yahoo Finance for COALINDIA...
+2025-10-30 11:01:47,238 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for COALINDIA
+2025-10-30 11:01:47,239 - data_fetcher - INFO - Fetching IOC data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:47,239 - upstox_client - ERROR - Error fetching historical data for IOC: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:47,240 - data_fetcher - WARNING - [WARN] Upstox returned no data for IOC
+2025-10-30 11:01:47,240 - data_fetcher - INFO - Trying Yahoo Finance for IOC...
+2025-10-30 11:01:47,402 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for IOC
+2025-10-30 11:01:47,403 - data_fetcher - INFO - Fetching BPCL data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:47,403 - upstox_client - ERROR - Error fetching historical data for BPCL: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:47,404 - data_fetcher - WARNING - [WARN] Upstox returned no data for BPCL
+2025-10-30 11:01:47,404 - data_fetcher - INFO - Trying Yahoo Finance for BPCL...
+2025-10-30 11:01:47,575 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for BPCL
+2025-10-30 11:01:47,577 - data_fetcher - INFO - Fetching GRASIM data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:47,577 - upstox_client - ERROR - Error fetching historical data for GRASIM: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:47,578 - data_fetcher - WARNING - [WARN] Upstox returned no data for GRASIM
+2025-10-30 11:01:47,578 - data_fetcher - INFO - Trying Yahoo Finance for GRASIM...
+2025-10-30 11:01:47,790 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for GRASIM
+2025-10-30 11:01:47,791 - data_fetcher - INFO - Fetching SHREECEM data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:47,791 - upstox_client - ERROR - Error fetching historical data for SHREECEM: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:47,792 - data_fetcher - WARNING - [WARN] Upstox returned no data for SHREECEM
+2025-10-30 11:01:47,792 - data_fetcher - INFO - Trying Yahoo Finance for SHREECEM...
+2025-10-30 11:01:48,003 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for SHREECEM
+2025-10-30 11:01:48,005 - data_fetcher - INFO - Fetching BRITANNIA data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:48,006 - upstox_client - ERROR - Error fetching historical data for BRITANNIA: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:48,006 - data_fetcher - WARNING - [WARN] Upstox returned no data for BRITANNIA
+2025-10-30 11:01:48,007 - data_fetcher - INFO - Trying Yahoo Finance for BRITANNIA...
+2025-10-30 11:01:48,164 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for BRITANNIA
+2025-10-30 11:01:48,165 - data_fetcher - INFO - Fetching DIVISLAB data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:48,165 - upstox_client - ERROR - Error fetching historical data for DIVISLAB: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:48,166 - data_fetcher - WARNING - [WARN] Upstox returned no data for DIVISLAB
+2025-10-30 11:01:48,166 - data_fetcher - INFO - Trying Yahoo Finance for DIVISLAB...
+2025-10-30 11:01:48,330 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for DIVISLAB
+2025-10-30 11:01:48,332 - data_fetcher - INFO - Fetching HEROMOTOCO data from 2025-09-30 to 2025-10-30
+2025-10-30 11:01:48,332 - upstox_client - ERROR - Error fetching historical data for HEROMOTOCO: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:01:48,333 - data_fetcher - WARNING - [WARN] Upstox returned no data for HEROMOTOCO
+2025-10-30 11:01:48,333 - data_fetcher - INFO - Trying Yahoo Finance for HEROMOTOCO...
+2025-10-30 11:01:48,473 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for HEROMOTOCO
+2025-10-30 11:01:48,475 - orchestrator - ERROR - Trading cycle failed: Object of type int64 is not JSON serializable
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\agents\orchestrator.py", line 77, in run_trading_cycle
+    picks = run_selector(top_n=3)  # Reduce to 3 for faster execution
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sande\stock_trader_AI_upstox\agents\selector_agent.py", line 118, in run_selector
+    {json.dumps(scored_tickers, indent=2)}
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 430, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable
+2025-10-30 11:06:13,245 - data_fetcher - INFO - Fetching RELIANCE data from 2025-09-30 to 2025-10-30
+2025-10-30 11:06:13,246 - upstox_client - ERROR - Error fetching historical data for RELIANCE: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\upstox_client.py", line 106, in get_historical_data
+    api_response = api_instance.get_historical_candle_data(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: HistoryApi.get_historical_candle_data() missing 1 required positional argument: 'api_version'
+2025-10-30 11:06:13,246 - data_fetcher - WARNING - [WARN] Upstox returned no data for RELIANCE
+2025-10-30 11:06:13,247 - data_fetcher - INFO - Trying Yahoo Finance for RELIANCE...
+2025-10-30 11:06:13,694 - data_fetcher - INFO - [OK] Yahoo Finance: Retrieved 21 rows for RELIANCE
+2025-10-30 11:06:14,323 - indicators - ERROR - Technical indicator computation failed: 'BBU_20_2.0'
+Traceback (most recent call last):
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'BBU_20_2.0'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sande\stock_trader_AI_upstox\tools\indicators.py", line 28, in compute_technical_indicators
+    df['bb_upper'] = bbands['BBU_20_2.0']
+                     ~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\site-packages\pandas\core\frame.py", line 4113, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sande\anaconda3\envs\python312\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'BBU_20_2.0'

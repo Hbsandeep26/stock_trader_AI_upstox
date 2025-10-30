@@ -1,0 +1,14 @@
+openai>=1.50.0
+upstox-python-sdk
+nsepython
+yfinance
+pandas
+numpy
+python-dotenv
+streamlit
+plotly
+schedule
+requests
+pytz
+pandas-ta
+#twilio
